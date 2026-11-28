@@ -1,0 +1,7 @@
+*.txt
+main
+*.exe
+output/
+*.out
+*.pdf
+*.docx
